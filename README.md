@@ -1,4 +1,4 @@
-## Hi there! I'm Rachel. 🌼
+## Hi, I'm Rachel!
 
 
 I'm a second year at Northeastern University studying:
